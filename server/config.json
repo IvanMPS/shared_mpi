@@ -1,0 +1,6 @@
+{
+  "http_port": 8080,
+  "db_path": "plc-bridge.db",
+  "setupc_path": "setupc.exe",
+  "relay_url": "ws://150.228.48.49:6100/bridge"
+}

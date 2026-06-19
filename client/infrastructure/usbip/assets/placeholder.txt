@@ -1,0 +1,1 @@
+Place usbipd-win.msi here to embed it in agent.exe.

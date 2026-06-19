@@ -1,0 +1,6 @@
+{
+  "agent_id": "b316a25d-3539-46ae-a2ee-19ef866e735e",
+  "name": "Agent-1",
+  "server_url": "ws://150.228.48.49:6100/ws",
+  "usb_bus_id": "1-9"
+}
